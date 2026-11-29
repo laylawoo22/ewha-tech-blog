@@ -11,3 +11,13 @@ article pre code { white-space: inherit; overflow-wrap: inherit; font: inherit; 
 article figure { width: 100%; max-width: 100%; margin: 20px 0; }
 article img { display: block; width: auto; max-width: 100%; height: auto; margin: 0 auto; }
 @media (max-width: 600px) { main { padding: 24px 12px; } article { padding: 18px; } h1 { font-size: 25px; } article pre { padding: 12px; font-size: 12px; } }
+pre {
+    background: #f1f5f3 !important;
+    color: #243d33 !important;
+    border: 1px solid #d5e0da !important;
+}
+
+pre code {
+    background: transparent !important;
+    color: #243d33 !important;
+}
