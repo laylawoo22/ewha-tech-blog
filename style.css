@@ -1,2 +1,24 @@
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&display=swap');*{box-sizing:border-box}body{margin:0;background:#f5f7f5;color:#24352e;font-family:'Noto Sans KR',sans-serif;line-height:1.85}header{background:#00462f;color:white;padding:20px max(6vw,20px)}header a{color:white;text-decoration:none;font-weight:700}main{max-width:900px;margin:auto;padding:42px 24px}h1{line-height:1.4;letter-spacing:-1px} .hero{padding:22px 0 32px}.eyebrow{font-size:13px;letter-spacing:2px;color:#38735b;font-weight:700}.item,article{background:white;border:1px solid #dce6df;border-radius:14px;padding:26px;margin-bottom:16px}.item{display:block;text-decoration:none;color:inherit}.item:hover{border-color:#16734c;background:#fbfefa}.item h2{font-size:20px;margin:8px 0}.tag{font-size:13px;color:#166445;font-weight:700}p{word-break:keep-all;overflow-wrap:anywhere}footer{text-align:center;color:#63766b;padding:24px;font-size:13px}a{color:#005c3c}article{padding:clamp(22px,5vw,50px)}a:focus-visible{outline:3px solid #328d64;outline-offset:4px}
 pre{background:#172b23;color:#f0f7f2;padding:18px;border-radius:10px;overflow-x:auto;font-size:13px;line-height:1.6;white-space:pre}pre code{font-family:Consolas,monospace}figure{margin:20px 0}figure img{width:100%;height:auto;border:1px solid #dce6df;border-radius:8px}figcaption{font-size:13px;color:#63766b;margin-top:8px}article h2{margin-top:32px}article h3{font-size:17px;margin-top:22px}
+pre {
+    background-color: #f1f5f3;
+    border: 1px solid #d5e0da;
+    border-radius: 12px;
+    padding: 20px;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+pre code {
+    font-family: Consolas, monospace;
+    font-size: inherit;
+    color: #243d33;
+    background: transparent;
+    white-space: inherit;
+    padding: 0;
+}
